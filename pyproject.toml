@@ -158,7 +158,7 @@ package = "custom_storage"
 package_dir = "src"
 filename = "CHANGELOG.rst"
 directory = "news/"
-version = "0.3.73"
+version = "0.3.74"
 issue_format = "`#{issue} <https://github.com/DLRSP/django-custom-storage/issues/{issue}>`_"
 
 type = [
@@ -173,7 +173,7 @@ type = [
 
 # bump-my-version
 [tool.bumpversion]
-current_version = "0.3.73"
+current_version = "0.3.74"
 commit = true
 tag = true
 allow_dirty = true
